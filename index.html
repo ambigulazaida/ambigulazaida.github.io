@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bar Ambigú · La Zaida</title>
+<style>
+  :root{
+    --rojo:#b3242b;
+    --rojo-osc:#7a1419;
+    --crema:#faf3e6;
+    --crema-osc:#f0e4cd;
+    --texto:#2b1a14;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--crema);
+    color:var(--texto);
+    font-family:'Georgia', 'Times New Roman', serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .checker-top, .checker-bottom{
+    height:14px;
+    background-image:
+      linear-gradient(45deg, var(--rojo) 25%, transparent 25%),
+      linear-gradient(-45deg, var(--rojo) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, var(--rojo) 75%),
+      linear-gradient(-45deg, transparent 75%, var(--rojo) 75%);
+    background-size:14px 14px;
+    background-color:var(--crema);
+  }
+  header{
+    text-align:center;
+    padding:28px 16px 18px;
+    background:var(--crema);
+  }
+  .badge{
+    display:inline-block;
+    background:var(--crema);
+    border:4px solid var(--rojo);
+    border-radius:50% / 60%;
+    padding:18px 30px;
+    transform:rotate(-2deg);
+  }
+  .badge .bar{
+    font-size:13px;
+    letter-spacing:6px;
+    color:var(--rojo);
+    font-weight:bold;
+  }
+  .badge h1{
+    margin:2px 0;
+    font-size:38px;
+    color:var(--rojo);
+    letter-spacing:2px;
+    font-family:'Georgia', serif;
+    font-weight:900;
+  }
+  .badge .sub{
+    font-size:12px;
+    letter-spacing:5px;
+    color:var(--rojo-osc);
+  }
+  .badge .carta{
+    font-style:italic;
+    font-size:14px;
+    color:var(--rojo-osc);
+  }
+  .ubicacion{
+    margin-top:10px;
+    font-size:13px;
+    color:var(--texto);
+    opacity:0.75;
+  }
+  nav{
+    position:sticky;
+    top:0;
+    z-index:10;
+    background:var(--rojo);
+    overflow-x:auto;
+    white-space:nowrap;
+    padding:10px 8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.2);
+  }
+  nav a{
+    color:var(--crema);
+    text-decoration:none;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:1px;
+    padding:6px 12px;
+    border:1px solid var(--crema);
+    border-radius:20px;
+    margin:0 4px;
+    display:inline-block;
+  }
+  main{
+    max-width:680px;
+    margin:0 auto;
+    padding:20px 16px 60px;
+  }
+  section{
+    margin-bottom:38px;
+  }
+  .titulo-seccion{
+    text-align:center;
+    color:var(--rojo);
+    font-size:26px;
+    letter-spacing:3px;
+    font-weight:900;
+    margin:0 0 4px;
+  }
+  .linea{
+    border:none;
+    border-top:2px solid var(--rojo);
+    width:60px;
+    margin:6px auto 18px;
+  }
+  .nota{
+    text-align:center;
+    font-size:12.5px;
+    font-style:italic;
+    opacity:0.75;
+    margin:-8px 0 18px;
+  }
+  .item{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:10px;
+    padding:9px 2px;
+    border-bottom:1px dotted #c9b9a3;
+  }
+  .item:last-child{border-bottom:none;}
+  .item .nombre{
+    font-weight:bold;
+    font-size:15.5px;
+  }
+  .item .desc{
+    display:block;
+    font-weight:normal;
+    font-size:12.5px;
+    opacity:0.75;
+    margin-top:2px;
+  }
+  .item .precio{
+    font-weight:bold;
+    color:var(--rojo-osc);
+    font-size:15px;
+    white-space:nowrap;
+  }
+  .pizzas-banner{
+    background:var(--rojo);
+    color:var(--crema);
+    text-align:center;
+    padding:6px;
+    border-radius:30px;
+    font-weight:bold;
+    font-size:13px;
+    margin-bottom:14px;
+  }
+  .extras-box{
+    background:var(--crema-osc);
+    border:1px dashed var(--rojo);
+    border-radius:10px;
+    padding:10px 14px;
+    font-size:12.5px;
+    text-align:center;
+    margin-top:14px;
+  }
+  footer{
+    text-align:center;
+    padding:24px 16px 50px;
+    font-size:12px;
+    opacity:0.7;
+  }
+  a.top-link{
+    color:var(--rojo);
+  }
+</style>
+</head>
+<body>
+
+<div class="checker-top"></div>
+
+<header>
+  <div class="badge">
+    <div class="bar">BAR</div>
+    <h1>AMBIGÚ</h1>
+    <div class="sub">LA ZAIDA</div>
+    <div class="carta">· Carta ·</div>
+  </div>
+  <div class="ubicacion">Piscinas La Zaida</div>
+</header>
+
+<nav>
+  <a href="#compartir">Compartir</a>
+  <a href="#ensaladas">Ensaladas</a>
+  <a href="#zagales">Zagales</a>
+  <a href="#cachopos">Cachopos</a>
+  <a href="#pizzas">Pizzas</a>
+  <a href="#bocadillos">Bocadillos</a>
+  <a href="#hamburguesas">Hamburguesa</a>
+  <a href="#tostadas">Tostadas</a>
+</nav>
+
+<main>
+
+  <section id="compartir">
+    <h2 class="titulo-seccion">Para Compartir</h2>
+    <hr class="linea">
+    <div class="item"><span class="nombre">Nachos con guacamole casero</span><span class="precio">7,50 €</span></div>
+    <div class="item"><span class="nombre">Patatas bravas / Alioli</span><span class="precio">7,00 €</span></div>
+    <div class="item"><span class="nombre">Patatas Ambigú<span class="desc">Bacon y queso fundido</span></span><span class="precio">8,00 €</span></div>
+    <div class="item"><span class="nombre">Huevos rotos<span class="desc">Jamón, torrezno y longaniza</span></span><span class="precio">10,50 €</span></div>
+    <div class="item"><span class="nombre">Oreja</span><span class="precio">8,50 €</span></div>
+    <div class="item"><span class="nombre">Puntillas</span><span class="precio">9,50 €</span></div>
+    <div class="item"><span class="nombre">Calamares</span><span class="precio">10,50 €</span></div>
+    <div class="item"><span class="nombre">Marinera<span class="desc">Tomate, cebolla, atún, anchoas del Cantábrico y aceituna negra de Aragón</span></span><span class="precio">10,00 €</span></div>
+  </section>
+
+  <section id="ensaladas">
+    <h2 class="titulo-seccion">Ensaladas</h2>
+    <hr class="linea">
+    <div class="item"><span class="nombre">César<span class="desc">Lechuga rebozada, bacon, picatostes y salsa César</span></span><span class="precio">10,50 €</span></div>
+    <div class="item"><span class="nombre">Ensalada de rulo de cabra<span class="desc">Lechuga, tomate, cebolla caramelizada, rulo de cabra, nueces y miel de Borderas</span></span><span class="precio">11,00 €</span></div>
+  </section>
+
+  <section id="zagales">
+    <h2 class="titulo-seccion">Para los Zagales</h2>
+    <hr class="linea">
+    <div class="item"><span class="nombre">Fingers con patatas</span><span class="precio">6,50 €</span></div>
+    <div class="item"><span class="nombre">Salchipapas</span><span class="precio">6,00 €</span></div>
+  </section>
+
+  <section id="cachopos">
+    <h2 class="titulo-seccion">Cachopos</h2>
+    <hr class="linea">
+    <p class="nota">En la medida de lo posible, nuestros productos serán Km 0, procedentes de la huerta zaidana.</p>
+    <div class="item"><span class="nombre">Clásico</span><span class="precio">15,00 €</span></div>
+    <div class="item"><span class="nombre">Cabrales</span><span class="precio">17,00 €</span></div>
+    <div class="item"><span class="nombre">Foie</span><span class="precio">17,00 €</span></div>
+  </section>
+
+  <section id="pizzas">
+    <h2 class="titulo-seccion">Pizzas</h2>
+    <hr class="linea">
+    <div class="pizzas-banner">10,50 € TODAS</div>
+    <div class="item"><span class="nombre">Pizza Barbacoa</span></div>
+    <div class="item"><span class="nombre">Pizza Jamón y queso</span></div>
+    <div class="item"><span class="nombre">Pizza Bacon y champiñón</span></div>
+    <div class="item"><span class="nombre">Pizza 4 estaciones</span></div>
+    <div class="item"><span class="nombre">Pizza 5 quesos</span></div>
+    <div class="item"><span class="nombre">Pizza Vegana</span></div>
+  </section>
+
+  <section id="bocadillos">
+    <h2 class="titulo-seccion">Bocadillos</h2>
+    <hr class="linea">
+    <div class="item"><span class="nombre">Campero<span class="desc">Pechuga, queso y huevo</span></span><span class="precio">7,00 €</span></div>
+    <div class="item"><span class="nombre">El va con queso<span class="desc">Bacon, queso y cebolla crujiente</span></span><span class="precio">7,00 €</span></div>
+    <div class="item"><span class="nombre">Zaidano<span class="desc">Pechuga empanada, bacon, lechuga, tomate y mayonesa</span></span><span class="precio">8,00 €</span></div>
+    <div class="item"><span class="nombre">Blanco y negro<span class="desc">Longaniza, pimiento y alioli</span></span><span class="precio">8,50 €</span></div>
+    <div class="item"><span class="nombre">Serranito<span class="desc">Lomo, jamón y pimiento</span></span><span class="precio">7,50 €</span></div>
+    <div class="item"><span class="nombre">Escoscao<span class="desc">Atún, lechuga, tomate, huevo duro y mayonesa</span></span><span class="precio">8,00 €</span></div>
+    <div class="item"><span class="nombre">Castizo<span class="desc">Calamares y salsa brava</span></span><span class="precio">9,00 €</span></div>
+    <div class="item"><span class="nombre">La Tozuda<span class="desc">Ternera Angus, queso, lechuga, tomate y cebolla crujiente en pan brioche</span></span><span class="precio">11,00 €</span></div>
+  </section>
+
+  <section id="hamburguesas">
+    <h2 class="titulo-seccion">Hamburguesa</h2>
+    <hr class="linea">
+    <div class="item"><span class="nombre">La Tozuda<span class="desc">Ternera Angus, queso, lechuga, tomate y cebolla crujiente en pan brioche</span></span><span class="precio">11,00 €</span></div>
+  </section>
+
+  <section id="tostadas">
+    <h2 class="titulo-seccion">Tostadas</h2>
+    <hr class="linea">
+    <div class="item"><span class="nombre">Nórdica<span class="desc">Salmón ahumado, aguacate y nueces</span></span><span class="precio">9,50 €</span></div>
+    <div class="item"><span class="nombre">Siciliana<span class="desc">Tomate, atún, anchoas y olivas negras</span></span><span class="precio">8,50 €</span></div>
+    <div class="item"><span class="nombre">Aragonesa<span class="desc">Jamón, tomate, tomate rallado y rulo de cabra</span></span><span class="precio">9,00 €</span></div>
+    <div class="extras-box">Extras: huevo, bacon o queso +0,50 €</div>
+  </section>
+
+</main>
+
+<div class="checker-bottom"></div>
+
+<footer>
+  Bar Ambigú · La Zaida<br>
+  <a class="top-link" href="#">↑ Volver arriba</a>
+</footer>
+
+</body>
+</html>
